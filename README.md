@@ -1,7 +1,7 @@
 ### Adeliya Leleytner
 
 **AI for Drug Discovery & Molecular Foundation Models | Scientific Agents & GPU Optimization**  
-`Syntelly` · Ex-`Xlabs`, `BostonGene` · Zurich (H1 2027, with B permit), currently in Belgrade, Serbia
+`Syntelly × IITP RAS` · Ex-`Xlabs`, `BostonGene` · Zurich (H1 2027, with B permit), currently in Belgrade, Serbia
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-0B5ED7?style=flat-square)](https://scholar.google.com/citations?user=FnmZ8GMAAAAJ&hl=en)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0001--8214--2496-0B5ED7?style=flat-square)](https://orcid.org/0009-0001-8214-2496)
@@ -10,7 +10,7 @@
 
 ---
 
-ML Research Engineer at Syntelly working on chemical data, molecular modeling, and tools for synthetic chemists. I started in QSAR/ADMET and multi-omics, curating a **1M-compound chemical dataset** and improving molecular property prediction by **10–15%**. In parallel I co-built multi-agent tools and Bayesian optimization workflows for synthetic chemists. Right now I am focused on **RL post-training of chemical co-folding models (`Boltz-2`) for selectivity**.
+ML Research Engineer at Syntelly × IITP RAS working on chemical data, molecular modeling, and tools for synthetic chemists. I started in QSAR/ADMET and multi-omics, curating a **1M-compound chemical dataset** and improving molecular property prediction by **10–15%**. In parallel I co-built multi-agent tools and Bayesian optimization workflows for synthetic chemists. Right now I am focused on **RL post-training of chemical co-folding models (`Boltz-2`) for selectivity**.
 
 - **Property prediction (QSAR/ADMET):** Improved molecular property prediction by **10–15%** over the 2024 baseline using leak-free splits, multi-task neural and boosted ensembles (`CatBoost`, `Chemprop`, `ChemBERTa`), and conformal calibration.
 - **Large-scale chemical dataset:** Built a curated dataset of **~1M compounds** and **11.5M records** across **180+ ML tasks**—covering ADMET, **460k** physical-chemistry and thermophysics measurements, **~70k** PFAS molecules, and **212k** quantum-chemistry links—with leak-free splits.
