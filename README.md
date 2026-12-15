@@ -1,7 +1,7 @@
 ### Adeliya Leleytner
 
-**ML Research Engineer — QSAR/ADMET & Chemical Data · Agents for Synthetic Chemistry & Catalysis BO · RL Post-Training for Chemical Models**  
-`Syntelly` · Ex-`Xlabs`, `BostonGene` · Zurich (H1 2027) · Open to EMEA / London / Amsterdam / Cambridge
+**ML Research Engineer — Molecular ML · Chemistry Agents · RL Post-Training**  
+`Syntelly` · Ex-`Xlabs`, `BostonGene` · Zurich (H1 2027, with B permit), currently in Belgrade, Serbia
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-0B5ED7?style=flat-square)](https://scholar.google.com/citations?user=FnmZ8GMAAAAJ&hl=en)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0001--8214--2496-0B5ED7?style=flat-square)](https://orcid.org/0009-0001-8214-2496)
