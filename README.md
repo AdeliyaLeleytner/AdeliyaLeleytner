@@ -1,6 +1,6 @@
 ### Adeliya Leleytner
 
-**ML Research Engineer — Molecular ML · Chemistry Agents · RL Post-Training**  
+**AI for Drug Discovery & Molecular Foundation Models | Scientific Agents & GPU Optimization**  
 `Syntelly` · Ex-`Xlabs`, `BostonGene` · Zurich (H1 2027, with B permit), currently in Belgrade, Serbia
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-0B5ED7?style=flat-square)](https://scholar.google.com/citations?user=FnmZ8GMAAAAJ&hl=en)
